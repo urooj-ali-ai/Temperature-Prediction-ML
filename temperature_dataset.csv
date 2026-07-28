@@ -1,0 +1,13 @@
+Humidity,WindSpeed,Temperature,Category
+30,5,18,Cold
+35,7,20,Cold
+40,6,22,Cold
+45,8,24,Cold
+50,9,26,Warm
+55,10,28,Warm
+60,11,30,Warm
+65,12,32,Warm
+70,13,34,Warm
+75,14,36,Hot
+80,15,38,Hot
+85,16,40,Hot
